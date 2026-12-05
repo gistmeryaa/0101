@@ -1,11 +1,9 @@
 #EXTM3U
 
-#EXTINF:-1, RESİDENT EVİL
-https://oktvru.k33n26.workers.dev/16568079223401.mp4
-#EXTINF:-1, MAVİ İZ
-https://oktvru.k33n26.workers.dev/16149412645546.mp4
 #EXTINF:-1, AÇLIK OYUNLARI
 http://zeustv.sbs:25461/movie/freetv_30112026/freetv_30112026/1197267.mkv
+#EXTINF:-1, MAVİ İZ
+https://oktvru.k33n26.workers.dev/16149412645546.mp4
 #EXTINF:-1, DEADPOOL
 https://pixeldrain.com/api/file/5poKKoqK
 #EXTINF:-1, JUMANJİ: YENİ SEVİYE
@@ -112,4 +110,6 @@ https://pixeldrain.com/api/file/de9PkV29
 https://pixeldrain.com/api/file/C5NWRbW1
 #EXTINF:-1, DÜŞLER
 https://godrive.erikkalinina1994.workers.dev/v/21158?q=1080
+#EXTINF:-1, RESİDENT EVİL
+https://oktvru.k33n26.workers.dev/16568079223401.mp4
 
